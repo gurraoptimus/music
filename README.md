@@ -1,9 +1,9 @@
 
 # 🎵 DinoRainbowGirlMusic
 
-### Independent Music Artist · Powered by Gurraoptimus Development
+### Music Artist · Powered by Gurraoptimus Development
 
-Welcome to **DinoRainbowGirlMusic** — an independent music project focused on creativity, emotion, and unique sounds.
+Welcome to **DinoRainbowGirlMusic** — an music project focused on creativity, emotion, and unique sounds.
 
 <!-- From relaxing Lo-Fi beats to-->  dark ambient pop and electronic music, every song tells a story.
 
@@ -27,9 +27,14 @@ DinoRainbowGirlMusic explores different musical styles and creates original musi
 - Memories
 - Stay A While
 - Better Days
-- Late Nights -->
+- Late Nights 
+- Arcades Delight
+- Tomorrow Can Wait
+- Coffee Stains -->
 
 ### Other Releases
+
+- Christmas After Midnight (feat. S-Cat)
 - I Saw You in a Cursed Spring (Norowareta haru)
 - Somewhere in the Darkness (I Still Miss You…)
 - Cherry Blossom
@@ -39,8 +44,8 @@ DinoRainbowGirlMusic explores different musical styles and creates original musi
 - Cactus
 - (EP) Year Zero
 
-<!-- - I Saw You in a Cursed Spring (Dance Remix)
-- GORZ SKARN BURZUM -->
+<!-- - I Saw You in a Cursed Spring (Dance Remix)->
+<!-- - GORZ SKARN BURZUM -->
 
 ## 🎧 Listen to My Music
 
