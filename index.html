@@ -6,13 +6,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071522">
-<meta name="description" content="Christmas After Midnight (feat. S-Cat) by DinoRainbowGirlMusic. Out December 24, 2026.">
-<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e2/81/5fe28188-3e3a-4249-af4a-280cb414cf42/artwork.jpg/316x316bb.webp">
-<meta property="og:image:alt" content="Christmas After Midnight (feat. S-Cat) artwork">
+<meta name="description" content="I Saw You in a Cursed Spring (Dance Remix) by DinoRainbowGirlMusic. Out December 29, 2026.">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6e/0e/146e0eed-fc87-5134-9166-cb4b52dedc41/artwork.jpg/592x592bb.webp">
+<meta property="og:image:alt" content="single artwork">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e2/81/5fe28188-3e3a-4249-af4a-280cb414cf42/artwork.jpg/316x316bb.webp">
-<link rel="icon" href="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e2/81/5fe28188-3e3a-4249-af4a-280cb414cf42/artwork.jpg/316x316bb.webp" sizes="any">
-<title>Christmas After Midnight (feat. S-Cat) | DinoRainbowGirlMusic</title>
+<meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6e/0e/146e0eed-fc87-5134-9166-cb4b52dedc41/artwork.jpg/592x592bb.webp">
+<link rel="icon" href="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6e/0e/146e0eed-fc87-5134-9166-cb4b52dedc41/artwork.jpg/592x592bb.webp" sizes="any">
+<title>I Saw You in a Cursed Spring | DinoRainbowGirlMusic</title>
 <script>
 function showErrorPage(){
  const reveal=()=>{
@@ -118,7 +118,21 @@ h1 span{display:block;color:#b5edff;font-weight:500}
 @keyframes toastIn{from{opacity:0;transform:translate(-50%,18px) scale(.96)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
 @keyframes toastOut{from{opacity:1;transform:translate(-50%,0) scale(1)}to{opacity:0;transform:translate(-50%,12px) scale(.97)}}
 .note{display:none}
+.page[hidden],.about-page[hidden],.about-section[hidden]{display:none}
+.about-page{position:fixed;z-index:20;inset:0;display:block;width:auto;min-height:100vh;margin:0;padding:24px;overflow-y:auto;background:linear-gradient(120deg,rgba(3,12,25,.94),rgba(4,24,42,.86),rgba(2,10,22,.95)),url("exteneded-cover-art.png") center/cover no-repeat}
+.about-content{width:min(680px,100%);margin:0 auto}
+.about-header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:12px}
+.about-page h1{margin:0;color:var(--ice);font-size:clamp(2rem,6vw,3rem);font-weight:400;letter-spacing:-.05em}
+.about-page p{color:#d1edfa;line-height:1.6}
+.about-intro{margin:0 0 24px;color:var(--muted)!important}
+.about-section{margin-top:16px;padding:22px}
+.about-section h2{margin:0 0 8px;color:var(--ice);font-size:1.2rem;font-weight:550}
+.about-section p{margin:0}
+.about-back{display:inline-block;margin-top:24px;color:var(--ice);font-size:.85rem;text-decoration:none}
+.about-back:hover{text-decoration:underline}
 footer{flex:0 0 auto;padding:10px 12px;color:#7798ad;text-align:center;font-size:.7rem}
+footer a{color:inherit;text-decoration:none}
+footer a:hover{text-decoration:underline}
 footer strong{color:#c6ecfb;font-weight:500}
 .update-bar{padding:7px 12px;border-top:1px solid var(--line);background:#061523a8;color:var(--muted);text-align:center;font-size:.85rem}
 .update-bar[hidden]{display:none}
@@ -154,16 +168,16 @@ footer strong{color:#c6ecfb;font-weight:500}
   <span class="brand-mark" aria-hidden="true">{G}</span>
   <span class="brand-wordmark"><span class="brand-name">Gurraoptimus</span><span class="brand-subtitle">Development</span></span>
  </div>
- <div class="pill">RELEASE · 2026</div>
+ <div class="pill">RELEASE · <span id="year"></span></div>
 </header>
 
 <main>
  <section class="hero">
   <div class="eyebrow"><span class="pulse-dot"></span><span id="release-status">NEW SINGLE</span></div>
-  <h1>Christmas<span>After Midnight</span></h1>
-  <p class="subtitle">(feat. S-Cat)</p>
+  <h1>I Saw You in <span>a Cursed Spring</span></h1>
+  <p class="subtitle">(Dance Remix)</p>
   <div class="release-date">✦ &nbsp; <time class="release-date-value"></time></div>
-  <p class="artist">release by DinoRainbowGirlMusic & S-Cat</p>
+  <p class="artist">release by DinoRainbowGirlMusic</p>
  </section> 
 
 
@@ -180,20 +194,20 @@ footer strong{color:#c6ecfb;font-weight:500}
 
  <section class="glass music-card" aria-label="Upcoming song release">
   <div class="cover-container">
-   <img class="cover-art" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e2/81/5fe28188-3e3a-4249-af4a-280cb414cf42/artwork.jpg/316x316bb.webp" alt="Christmas After Midnight (feat. S-Cat) — single artwork" loading="eager" decoding="async">
+   <img class="cover-art" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6e/0e/146e0eed-fc87-5134-9166-cb4b52dedc41/artwork.jpg/592x592bb.webp" alt="artwork" loading="eager" decoding="async">
   </div>
   <div class="track-info">
    <span class="preview-label">✦ &nbsp; RELEASE</span>
-   <h2 class="track-title">Christmas After Midnight</h2>
-   <p class="track-subtitle">(feat. S-Cat)</p>
-   <p class="track-artist">DinoRainbowGirlMusic & S-Cat</p>
+   <h2 class="track-title">I Saw You in a Cursed Spring</h2>
+   <p class="track-subtitle">(Dance Remix)</p>
+   <p class="track-artist">DinoRainbowGirlMusic</p>
    <div class="track-divider"></div>
   <p class="track-description">A new single by DinoRainbowGirlMusic. Available <time class="release-date-value"></time>.</p>
   </div>
  </section>
 
  <div class="actions">
-  <a class="btn primary" href="https://open.spotify.com/album/0ve7XcexBvcv5gd1cU1V8R" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">
+  <a class="btn primary" href="https://open.spotify.com/album/0zIfL1w72gbaiDxCyw0vCk" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">
    <!-- Spotify SVG -->
    <svg
   class="spotify-icon"
@@ -231,7 +245,7 @@ footer strong{color:#c6ecfb;font-weight:500}
    <span>Listen on Spotify</span>
   </a>
 
-  <a class="btn" href="https://music.apple.com/us/album/christmas-after-midnight-feat-s-cat-single/6849276051" target="_blank" rel="noopener noreferrer" aria-label="Listen on Apple Music">
+  <a class="btn" href="https://music.apple.com/us/album/i-saw-you-in-a-cursed-spring-dance-remix-single/6847097982" target="_blank" rel="noopener noreferrer" aria-label="Listen on Apple Music">
    <!-- Apple Music SVG mark -->
    <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
     <defs>
@@ -258,12 +272,30 @@ footer strong{color:#c6ecfb;font-weight:500}
   </button>
  </div>
 
- <p class="note">Christmas After Midnight.<br>(feat. S-Cat) — <time class="release-date-value"></time>.</p>
+ <p class="note">I Saw You in a Cursed Spring.<br>(Dance Remix) — <time class="release-date-value"></time>.</p>
 </main>
 
-<footer>© <span id="year"></span> <strong>DinoRainbowGirlMusic</strong> · Created with care by <strong>Gurraoptimus Development</strong></footer>
+<footer>© <span id="year"></span> <a href="#about-artist"><strong>DinoRainbowGirlMusic</strong></a> · Created with care by <a href="#about-label"><strong>Gurraoptimus Development</strong></a></footer>
 <div class="update-bar" id="update-bar" hidden>Last updated: <time id="last-updated"></time></div>
 </div>
+
+<main class="about-page" id="about-page" hidden>
+ <div class="about-content">
+  <header class="about-header">
+   <h1>About</h1>
+  </header>
+  <p class="about-intro">A about the artist behind the music.</p>
+  <section class="about-section glass" id="about-artist" aria-labelledby="about-artist-heading" hidden>
+   <h2 id="about-artist-heading">DinoRainbowGirlMusic</h2>
+   <p>A Swedish Music Producer and IT Developer. He has a passion for Computers.</p>
+  </section>
+  <section class="about-section glass" id="about-label" aria-labelledby="about-label-heading" hidden>
+   <h2 id="about-label-heading">Gurraoptimus Development</h2>
+   <p>The label behind DinoRainbowGirlMusic and its releases.</p>
+  </section>
+  <a class="about-back" href="#" aria-label="Back to the release"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></a>
+ </div>
+</main>
 
 <main id="error-page" role="alert" aria-labelledby="error-title" hidden>
  <div class="error-content">
@@ -282,17 +314,18 @@ footer strong{color:#c6ecfb;font-weight:500}
 </div>
 <canvas id="confetti-canvas" aria-hidden="true" hidden></canvas>
 <dialog class="release-dialog" id="release-dialog" aria-labelledby="release-dialog-title" aria-describedby="release-dialog-message">
- <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/e2/81/5fe28188-3e3a-4249-af4a-280cb414cf42/artwork.jpg/316x316bb.webp" alt="Christmas After Midnight (feat. S-Cat) single artwork" loading="eager" decoding="async">
+ <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6e/0e/146e0eed-fc87-5134-9166-cb4b52dedc41/artwork.jpg/592x592bb.webp" alt="I Saw You in a Cursed Spring single artwork" loading="eager" decoding="async">
  <h2 id="release-dialog-title">OUT NOW!</h2>
- <p id="release-dialog-message">Christmas After Midnight (feat. S-Cat) by DinoRainbowGirlMusic is out now.</p>
+ <p id="release-dialog-message">I Saw You in a Cursed Spring (Dance Remix) by DinoRainbowGirlMusic is out now.</p>
  <button class="btn primary" id="release-dialog-close" type="button">Continue</button>
 </dialog>
 
 <script>
 const $ = id => document.getElementById(id);
+const isAboutPage=()=>location.hash==="#about-artist"||location.hash==="#about-label";
 
-// Release countdown: Dec 24, 2026 at midnight in Sweden.
-const releaseAt = new Date("2026-12-24T03:00:00+01:00").getTime();
+// Release countdown: Dec 29, 2026 at midnight in Sweden.
+const releaseAt = new Date("2026-12-29T06:00:00+01:00").getTime();
 const releaseDate=new Intl.DateTimeFormat("en-US",{
  month:"short",day:"numeric",year:"numeric",timeZone:"Europe/Stockholm"
 });
@@ -368,9 +401,11 @@ function announceRelease(){
  $("release-status").textContent="OUT NOW!";
  $("countdown-heading").textContent="OUT NOW!";
  $("countdown").setAttribute("aria-label","The song is out now");
- $("countdown-note").textContent="It's release day! Christmas After Midnight (feat. S-Cat) is here.";
- $("release-dialog").showModal();
- launchConfetti();
+ $("countdown-note").textContent="It's release day! I Saw You in a Cursed Spring (Dence Remix) is here.";
+ if(!isAboutPage()){
+  $("release-dialog").showModal();
+  launchConfetti();
+ }
 }
 
 function updateCountdown(){
@@ -401,9 +436,24 @@ if(!Number.isNaN(lastModified.getTime())){
 }
 
 const page=$("page");
+const aboutPage=$("about-page");
 function fitPage(){
  page.style.transform=`scale(${Math.min(1,(window.innerHeight-1)/page.scrollHeight)})`;
 }
+const homeTitle=document.title;
+function syncAboutPage(){
+ const section=location.hash==="#about-artist"?$("about-artist"):
+  location.hash==="#about-label"?$("about-label"):null;
+ if(section&&$("release-dialog").open)$("release-dialog").close();
+ page.hidden=Boolean(section);
+ aboutPage.hidden=!section;
+ $("about-artist").hidden=section!==$("about-artist");
+ $("about-label").hidden=section!==$("about-label");
+ document.title=section?`${section.id==="about-artist"?"DinoRainbowGirlMusic":"Gurraoptimus Development"} | About`:homeTitle;
+ fitPage();
+}
+window.addEventListener("hashchange",syncAboutPage);
+syncAboutPage();
 window.addEventListener("resize",fitPage);
 if(window.ResizeObserver)new ResizeObserver(fitPage).observe(page);
 fitPage();
